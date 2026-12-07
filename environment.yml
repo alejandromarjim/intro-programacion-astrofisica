@@ -1,0 +1,13 @@
+# Entorno conda para la sesión:
+#   conda env create -f environment.yml
+#   conda activate astro-prog
+name: astro-prog
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - jupyterlab
+  - jupytext

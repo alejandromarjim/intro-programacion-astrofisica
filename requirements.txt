@@ -1,0 +1,7 @@
+# Paquetes de Python para la sesión (pip install -r requirements.txt)
+numpy>=1.22
+scipy>=1.8
+matplotlib>=3.5
+jupyterlab>=3.0
+# Solo para regenerar los cuadernos de clase a partir de scripts_py/ (profesor)
+jupytext>=1.14
