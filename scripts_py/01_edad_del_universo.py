@@ -5,14 +5,14 @@
 # tiempo salió la luz de una galaxia con redshift $z$? ¿Qué edad tiene el universo?
 #
 # **¿Qué tenemos?** Un modelo cosmológico: $H_0=100\,h$ km s$^{-1}$ Mpc$^{-1}$, $\Omega_M$ y $\Omega_\Lambda$
-# (la curvatura es $\Omega_k=1-\Omega_M-\Omega_\Lambda$). Y la relación entre tiempo y redshift,
+# (la curvatura es $\Omega_K=1-\Omega_M-\Omega_\Lambda$). Y la relación entre tiempo y redshift,
 # $dt=-dz/[(1+z)H(z)]$.
 #
 # **¿Qué queremos?** El tiempo de retrospección $t_{\rm retro}(z)$, la edad $t_0$ y el redshift al que la luz
 # salió hace 10 mil millones de años.
 #
 # **Ecuaciones.**
-# $$E(z)=\frac{H(z)}{H_0}=\sqrt{\Omega_M(1+z)^3+\Omega_k(1+z)^2+\Omega_\Lambda},\qquad
+# $$E(z)=\frac{H(z)}{H_0}=\sqrt{\Omega_M(1+z)^3+\Omega_K(1+z)^2+\Omega_\Lambda},\qquad
 # t_{\rm retro}(z)=\frac{1}{H_0}\int_0^z\frac{dz'}{(1+z')\,E(z')},\qquad t_0=t_{\rm retro}(\infty)$$
 #
 # | Símbolo | Qué es |
